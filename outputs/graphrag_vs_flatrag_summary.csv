@@ -1,0 +1,16 @@
+Loại câu hỏi,Metric,Flat RAG,GraphRAG,Nhận xét phân tích
+cross-doc,Comprehensiveness,3.136,2.773,Hai phương pháp gần nhau.
+cross-doc,Faithfulness,3.409,3.091,Hai phương pháp gần nhau.
+cross-doc,Multi-hop reasoning,3.136,2.727,Hai phương pháp gần nhau.
+cross-doc,Latency (s),1.897,1.959,Flat RAG thường rẻ/nhanh hơn.
+cross-doc,Token usage,638.682,509.909,GraphRAG không đắt hơn trong sample này.
+factoid,Comprehensiveness,5.0,5.0,Hai phương pháp gần nhau.
+factoid,Faithfulness,5.0,5.0,Hai phương pháp gần nhau.
+factoid,Multi-hop reasoning,5.0,5.0,Hai phương pháp gần nhau.
+factoid,Latency (s),1.607,1.395,GraphRAG không đắt hơn trong sample này.
+factoid,Token usage,598.6,471.0,GraphRAG không đắt hơn trong sample này.
+multi-hop,Comprehensiveness,2.87,3.087,Hai phương pháp gần nhau.
+multi-hop,Faithfulness,3.087,3.304,Hai phương pháp gần nhau.
+multi-hop,Multi-hop reasoning,2.913,3.087,Hai phương pháp gần nhau.
+multi-hop,Latency (s),2.625,2.239,GraphRAG không đắt hơn trong sample này.
+multi-hop,Token usage,689.478,541.957,GraphRAG không đắt hơn trong sample này.
